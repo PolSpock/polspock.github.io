@@ -220,18 +220,18 @@
 		<span>Appli <b>Starflip</b></span>
 		<span>Package <b>com.ppeb.starflip</b></span>
 		<span>Éditeur <b>PPEB</b></span>
-		<span>En vigueur <b>2026-12-02</b> (version 1)</span>
+		<span>En vigueur <b>2026-12-03</b> (version 2)</span>
 		<span>Contact <b><a href="mailto:ppeb.dev@gmail.com">ppeb.dev@gmail.com</a></b></span>
 	</div>
 
 	<div class="card headline">
 		<div class="dot">&#10022;</div>
-		<p><b>Votre partie reste sur votre téléphone.</b> Starflip n'a pas de compte joueur et pas d'outil d'analyse d'audience. Trois services traitent des données hors de votre appareil : Google AdMob pour les publicités, Google Play pour l'achat facultatif qui les retire, et Unity IAP, la bibliothèque qui relie le jeu à Google Play.</p>
+		<p><b>Votre partie reste sur votre téléphone.</b> Seul votre score en sort, sur Android, si vous êtes connecté à Google Play Games. Starflip ne vous crée pas de compte et n'a pas d'outil d'analyse d'audience. Quatre services traitent des données hors de votre appareil : Google AdMob pour les publicités, Google Play pour l'achat facultatif qui les retire, Unity IAP, la bibliothèque qui relie le jeu à Google Play, et Google Play Games pour le classement.</p>
 	</div>
 
 	<div class="card">
-		<h2>Ce que le jeu garde sur votre appareil, et qui n'en sort pas</h2>
-		<p><b>Votre profil</b>, dans le stockage privé de l'application : meilleurs scores, planches tracées, succès, nombre de parties, de lancers et de coups de flipper (ils règlent les conseils et l'aide de vos premières parties).</p>
+		<h2>Ce que le jeu garde sur votre appareil</h2>
+		<p><b>Votre profil</b>, dans le stockage privé de l'application : meilleurs scores, planches tracées, succès, nombre de parties, de lancers et de coups de flipper (ils règlent les conseils et l'aide de vos premières parties). Rien de tout cela ne quitte l'appareil, sauf vos scores quand vous êtes connecté à Google Play Games (voir plus bas).</p>
 		<p><b>Vos réglages</b> : volumes, secousses, éclairs, vue, vibrations.</p>
 		<p><b>Une copie de votre achat « Remove ads »</b>, pour jouer sans publicité hors ligne. Google Play reste la référence : le jeu la relit à chaque lancement.</p>
 		<p><b>Votre réponse au formulaire de consentement</b>, gardée par le SDK de Google sur l'appareil.</p>
@@ -252,6 +252,13 @@
 	</div>
 
 	<div class="card">
+		<h2>Le classement : Google Play Games, sur Android</h2>
+		<p>Sur Android, le classement du jeu, le registre des observateurs, passe par les <b>services de jeux Google Play</b> (Google LLC). Au lancement, Google Play Games vous connecte avec votre profil Play Games, sans bouton dans le jeu. Si vous n'avez pas de profil, si vous refusez la connexion, ou sur iPhone et iPad, le registre n'apparaît pas et le jeu n'envoie aucun score.</p>
+		<p>Quand vous êtes connecté, le jeu envoie à Google <b>le score de chaque partie terminée</b>, et une fois votre meilleur score. Google le rattache à votre <b>profil Play Games</b> (nom de joueur, avatar, identifiant de joueur) et garde votre meilleur score dans le classement. Le jeu lit en retour les lignes du classement autour de la vôtre : le <b>nom de joueur et le score</b> d'autres joueurs. Ce que les autres joueurs voient de vous dépend de la visibilité de votre profil, que vous réglez dans l'application Play Games.</p>
+		<p>Le SDK Play Games envoie aussi à Google des données d'analyse et de diagnostic sur son propre fonctionnement. Google décrit son traitement dans sa <a href="https://policies.google.com/privacy">politique de confidentialité</a>.</p>
+	</div>
+
+	<div class="card">
 		<h2>Votre consentement, et comment changer d'avis</h2>
 		<p>Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un <b>formulaire de consentement</b> (Google User Messaging Platform) s'affiche au premier lancement, avant toute publicité. <b>Refuser ne change rien au jeu</b> : les mêmes publicités et la même balle offerte restent proposées, en version non personnalisée.</p>
 		<p>Tant que la loi de votre territoire l'exige, le lien <b>« Privacy choices »</b>, en bas de la carte de pause et de réglages, rouvre ce formulaire à tout moment.</p>
@@ -260,7 +267,7 @@
 
 	<div class="card" id="droits">
 		<h2>Vos droits</h2>
-		<p>Vous pouvez <b>réinitialiser ou supprimer l'identifiant publicitaire</b> de votre appareil dans ses réglages (Android : Paramètres &gt; Google &gt; Annonces ; iOS : Réglages &gt; Confidentialité et sécurité &gt; Suivi). Désinstaller le jeu, ou effacer les données de l'application, supprime tout ce qu'il garde sur votre appareil. Votre achat reste attaché à votre compte Google Play et revient à la réinstallation.</p>
+		<p>Vous pouvez <b>réinitialiser ou supprimer l'identifiant publicitaire</b> de votre appareil dans ses réglages (Android : Paramètres &gt; Google &gt; Annonces ; iOS : Réglages &gt; Confidentialité et sécurité &gt; Suivi). Désinstaller le jeu, ou effacer les données de l'application, supprime tout ce qu'il garde sur votre appareil. Votre achat reste attaché à votre compte Google Play et revient à la réinstallation. Les données que Google Play Games garde pour Starflip, dont vos scores, se suppriment depuis votre profil Play Games, et votre compte Play Games entier depuis votre compte Google.</p>
 		<p>Pour toute question, demande d'accès ou de suppression, écrivez à <a href="mailto:ppeb.dev@gmail.com">ppeb.dev@gmail.com</a> ; les demandes qui relèvent de Google ou d'Unity leur sont transmises, ou renvoyées vers leurs propres outils.</p>
 	</div>
 
@@ -272,17 +279,17 @@
 	<div class="card">
 		<h2>Ce qui n'existe pas dans Starflip</h2>
 		<ul class="status">
-			<li><span class="tag">Absent</span> Compte joueur ou identifiant de connexion</li>
+			<li><span class="tag">Absent</span> Compte Starflip ou mot de passe à créer</li>
 			<li><span class="tag">Absent</span> SDK d'analytique ou de mesure d'audience</li>
 			<li><span class="tag">Absent</span> Abonnement, monnaie virtuelle ou achat de hasard</li>
-			<li><span class="tag">Absent</span> Partage de données avec un autre tiers qu'AdMob, Google Play et Unity IAP</li>
+			<li><span class="tag">Absent</span> Partage de données avec un autre tiers qu'AdMob, Google Play, Google Play Games et Unity IAP</li>
 			<li><span class="tag">Absent</span> Accès aux contacts, photos, micro, caméra, position</li>
 		</ul>
 	</div>
 
 	<div class="card">
 		<h2>Modifications de cette politique</h2>
-		<p>Cette page change chaque fois que le traitement de données de Starflip change vraiment. La date « en vigueur » en haut de page indique toujours la version courante. Version 1 (2026-12-02) : première version, avec Google AdMob, l'achat « Remove ads » et Unity IAP.</p>
+		<p>Cette page change chaque fois que le traitement de données de Starflip change vraiment. La date « en vigueur » en haut de page indique toujours la version courante. Version 2 (2026-12-03) : le classement Google Play Games, sur Android. Version 1 (2026-12-02) : première version, avec Google AdMob, l'achat « Remove ads » et Unity IAP.</p>
 	</div>
 
 	<header id="en" style="margin-top: 44px;">
@@ -295,18 +302,18 @@
 		<span>App <b>Starflip</b></span>
 		<span>Package <b>com.ppeb.starflip</b></span>
 		<span>Publisher <b>PPEB</b></span>
-		<span>Effective <b>2026-12-02</b> (version 1)</span>
+		<span>Effective <b>2026-12-03</b> (version 2)</span>
 		<span>Contact <b><a href="mailto:ppeb.dev@gmail.com">ppeb.dev@gmail.com</a></b></span>
 	</div>
 
 	<div class="card headline">
 		<div class="dot">&#10022;</div>
-		<p><b>Your game stays on your phone.</b> Starflip has no player account and no analytics tool. Three services process data off your device: Google AdMob for the ads, Google Play for the optional purchase that removes them, and Unity IAP, the library that connects the game to Google Play.</p>
+		<p><b>Your game stays on your phone.</b> Only your score leaves it, on Android, if you are signed in to Google Play Games. Starflip creates no account for you and has no analytics tool. Four services process data off your device: Google AdMob for the ads, Google Play for the optional purchase that removes them, Unity IAP, the library that connects the game to Google Play, and Google Play Games for the leaderboard.</p>
 	</div>
 
 	<div class="card">
-		<h2>What the game keeps on your device, and never sends</h2>
-		<p><b>Your profile</b>, in the app's private storage: best scores, charted plates, achievements, the number of games, launches and flipper strokes (they set the tips and the help of your first games).</p>
+		<h2>What the game keeps on your device</h2>
+		<p><b>Your profile</b>, in the app's private storage: best scores, charted plates, achievements, the number of games, launches and flipper strokes (they set the tips and the help of your first games). None of it leaves the device, except your scores when you are signed in to Google Play Games (see below).</p>
 		<p><b>Your settings</b>: volumes, shake, flashes, view, vibration.</p>
 		<p><b>A copy of your "Remove ads" purchase</b>, so you can play ad-free offline. Google Play remains the reference: the game checks it again at every launch.</p>
 		<p><b>Your answer to the consent form</b>, kept on the device by Google's SDK.</p>
@@ -327,6 +334,13 @@
 	</div>
 
 	<div class="card">
+		<h2>The leaderboard: Google Play Games, on Android</h2>
+		<p>On Android, the game's leaderboard, the register of observers, runs on <b>Google Play Games services</b> (Google LLC). At launch, Google Play Games signs you in with your Play Games profile, with no button in the game. If you have no profile, if you decline to sign in, or on iPhone and iPad, the register does not appear and the game sends no score.</p>
+		<p>When you are signed in, the game sends Google <b>the score of each finished game</b>, and your best score once. Google ties it to your <b>Play Games profile</b> (gamer name, avatar, player ID) and keeps your best score on the leaderboard. In return, the game reads the leaderboard rows around yours: other players' <b>gamer names and scores</b>. What other players see of you depends on your profile's visibility, which you set in the Play Games app.</p>
+		<p>The Play Games SDK also sends Google analytics and diagnostics about its own operation. Google describes its processing in its <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
+	</div>
+
+	<div class="card">
 		<h2>Your consent, and how to change your mind</h2>
 		<p>In the European Economic Area, the United Kingdom and Switzerland, a <b>consent form</b> (Google User Messaging Platform) is shown at first launch, before any ad. <b>Declining changes nothing in the game</b>: the same ads and the same extra ball are offered, non-personalized.</p>
 		<p>As long as the law of your territory requires it, the <b>"Privacy choices"</b> link, at the bottom of the pause and settings card, reopens that form at any time.</p>
@@ -335,7 +349,7 @@
 
 	<div class="card" id="rights">
 		<h2>Your rights</h2>
-		<p>You can <b>reset or delete your device's advertising identifier</b> in its settings (Android: Settings &gt; Google &gt; Ads; iOS: Settings &gt; Privacy &amp; Security &gt; Tracking). Uninstalling the game, or clearing the app's data, deletes everything it keeps on your device. Your purchase stays tied to your Google Play account and comes back when you reinstall.</p>
+		<p>You can <b>reset or delete your device's advertising identifier</b> in its settings (Android: Settings &gt; Google &gt; Ads; iOS: Settings &gt; Privacy &amp; Security &gt; Tracking). Uninstalling the game, or clearing the app's data, deletes everything it keeps on your device. Your purchase stays tied to your Google Play account and comes back when you reinstall. The data Google Play Games keeps for Starflip, your scores included, can be deleted from your Play Games profile, and your whole Play Games account from your Google Account.</p>
 		<p>For any question, access or deletion request, write to <a href="mailto:ppeb.dev@gmail.com">ppeb.dev@gmail.com</a>; requests that belong to Google or Unity are forwarded to them, or pointed to their own tools.</p>
 	</div>
 
@@ -347,17 +361,17 @@
 	<div class="card">
 		<h2>What does not exist in Starflip</h2>
 		<ul class="status">
-			<li><span class="tag">None</span> Player account or login identifier</li>
+			<li><span class="tag">None</span> Starflip account or password to create</li>
 			<li><span class="tag">None</span> Analytics or audience measurement SDK</li>
 			<li><span class="tag">None</span> Subscription, virtual currency or paid random items</li>
-			<li><span class="tag">None</span> Data sharing with any third party other than AdMob, Google Play and Unity IAP</li>
+			<li><span class="tag">None</span> Data sharing with any third party other than AdMob, Google Play, Google Play Games and Unity IAP</li>
 			<li><span class="tag">None</span> Access to contacts, photos, microphone, camera, location</li>
 		</ul>
 	</div>
 
 	<div class="card">
 		<h2>Changes to this policy</h2>
-		<p>This page changes whenever Starflip's data processing really changes. The "effective" date at the top always shows the current version. Version 1 (2026-12-02): first version, with Google AdMob, the "Remove ads" purchase and Unity IAP.</p>
+		<p>This page changes whenever Starflip's data processing really changes. The "effective" date at the top always shows the current version. Version 2 (2026-12-03): the Google Play Games leaderboard, on Android. Version 1 (2026-12-02): first version, with Google AdMob, the "Remove ads" purchase and Unity IAP.</p>
 	</div>
 
 	<footer>
