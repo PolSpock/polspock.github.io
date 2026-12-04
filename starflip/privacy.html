@@ -220,26 +220,26 @@
 		<span>Appli <b>Starflip</b></span>
 		<span>Package <b>com.ppeb.starflip</b></span>
 		<span>Éditeur <b>PPEB</b></span>
-		<span>En vigueur <b>2026-12-03</b> (version 2)</span>
+		<span>En vigueur <b>2026-12-04</b> (version 3)</span>
 		<span>Contact <b><a href="mailto:ppeb.dev@gmail.com">ppeb.dev@gmail.com</a></b></span>
 	</div>
 
 	<div class="card headline">
 		<div class="dot">&#10022;</div>
-		<p><b>Votre partie reste sur votre téléphone.</b> Seul votre score en sort, sur Android, si vous êtes connecté à Google Play Games. Starflip ne vous crée pas de compte et n'a pas d'outil d'analyse d'audience. Quatre services traitent des données hors de votre appareil : Google AdMob pour les publicités, Google Play pour l'achat facultatif qui les retire, Unity IAP, la bibliothèque qui relie le jeu à Google Play, et Google Play Games pour le classement.</p>
+		<p><b>Votre partie reste sur votre téléphone.</b> Sur Android, deux choses en sortent : votre score, si vous êtes connecté à Google Play Games, et des statistiques de jeu sans votre nom, tant que la mesure d'audience est allumée (en Europe, seulement si vous l'avez acceptée). Starflip ne vous crée pas de compte. Cinq services traitent des données hors de votre appareil : Google AdMob pour les publicités, Google Play pour l'achat facultatif qui les retire, Unity IAP, la bibliothèque qui relie le jeu à Google Play, Google Play Games pour le classement, et Google Analytics for Firebase pour la mesure d'audience.</p>
 	</div>
 
 	<div class="card">
 		<h2>Ce que le jeu garde sur votre appareil</h2>
-		<p><b>Votre profil</b>, dans le stockage privé de l'application : meilleurs scores, planches tracées, succès, nombre de parties, de lancers et de coups de flipper (ils règlent les conseils et l'aide de vos premières parties). Rien de tout cela ne quitte l'appareil, sauf vos scores quand vous êtes connecté à Google Play Games (voir plus bas).</p>
-		<p><b>Vos réglages</b> : volumes, secousses, éclairs, vue, vibrations.</p>
+		<p><b>Votre profil</b>, dans le stockage privé de l'application : meilleurs scores, planches tracées, succès, nombre de parties, de lancers et de coups de flipper (ils règlent les conseils et l'aide de vos premières parties). Rien de tout cela ne quitte l'appareil, sauf vos scores quand vous êtes connecté à Google Play Games, et le nombre de vos parties dans les statistiques de jeu (voir plus bas).</p>
+		<p><b>Vos réglages</b> : volumes, secousses, éclairs, vue, vibrations, statistiques d'usage.</p>
 		<p><b>Une copie de votre achat « Remove ads »</b>, pour jouer sans publicité hors ligne. Google Play reste la référence : le jeu la relit à chaque lancement.</p>
 		<p><b>Votre réponse au formulaire de consentement</b>, gardée par le SDK de Google sur l'appareil.</p>
 	</div>
 
 	<div class="card">
 		<h2>Les publicités, et ce que la régie collecte</h2>
-		<p>Starflip montre <b>une publicité plein écran entre deux parties</b>, jamais pendant une partie, jamais avant votre quatrième partie, et pas plus d'une toutes les trois minutes et demie de jeu. À la fin d'une partie, vous pouvez aussi choisir de regarder <b>une vidéo pour rejouer une balle</b>. Ces publicités sont servies par <b>Google AdMob</b> (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, États-Unis).</p>
+		<p>Starflip montre <b>une publicité plein écran entre deux parties</b>, jamais pendant une partie. Aujourd'hui, la première vient après trois parties finies, et deux publicités sont séparées par au moins trois minutes et demie de jeu. Ces réglages peuvent changer sans mise à jour du jeu, jamais en dessous de deux parties et de deux minutes. À la fin d'une partie, vous pouvez aussi choisir de regarder <b>une vidéo pour rejouer une balle</b>. Ces publicités sont servies par <b>Google AdMob</b> (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, États-Unis).</p>
 		<p>Pour les servir, le SDK AdMob peut traiter : l'<b>identifiant publicitaire</b> de votre appareil (Android : identifiant publicitaire Google ; iOS : IDFA, seulement si vous l'autorisez), votre <b>adresse IP</b> et la localisation approximative qui en découle, des <b>informations sur l'appareil</b> (modèle, système, langue, version de l'application), et vos <b>interactions avec les annonces</b> (affichage, clic, vidéo regardée jusqu'au bout).</p>
 		<p><b>Finalités</b> : diffuser les annonces, limiter leur répétition, mesurer les affichages et les récompenses, lutter contre la fraude. Avec votre consentement (voir plus bas), les annonces peuvent être personnalisées ; sans lui, elles sont contextuelles.</p>
 		<p>Google décrit son traitement dans sa <a href="https://policies.google.com/privacy">politique de confidentialité</a> et sur la page <a href="https://policies.google.com/technologies/partner-sites">Comment Google utilise les informations provenant des sites ou applications qui utilisent ses services</a>.</p>
@@ -259,8 +259,18 @@
 	</div>
 
 	<div class="card">
+		<h2>La mesure d'audience : Google Analytics for Firebase, sur Android</h2>
+		<p>Pour savoir où les nouveaux joueurs s'arrêtent et régler les publicités, Starflip compte comment on y joue, avec <b>Google Analytics for Firebase</b> (Google LLC). Le jeu envoie le début et la fin de chaque partie, avec sa durée, sa façon de finir et le nombre de vos parties. Il y ajoute les balles perdues, les planches tracées, la balle offerte (proposée, touchée, gagnée), les publicités entre deux parties (lancées, fermées), l'offre « Remove ads » (vue, touchée, achetée), et si vous avez retiré les publicités ou jouez à une version de test. Il n'envoie ni votre nom, ni votre profil Play Games, ni votre score.</p>
+		<p>Firebase y ajoute de lui-même un <b>identifiant d'installation tiré au hasard</b>, vos sessions et votre premier lancement, vos achats dans le jeu (produit, prix), la version du jeu, le modèle de l'appareil, son système et sa langue, et une position approximative déduite de votre adresse IP. Il ne collecte pas l'identifiant publicitaire de votre appareil.</p>
+		<p>Google efface le détail de ces statistiques au bout de 14 mois ; ses rapports n'en gardent que des totaux. Notre compte Google Analytics ne partage ces données avec Google que pour l'assistance technique. Il est relié à notre compte AdMob, qui les lit pour ses rapports.</p>
+		<p>Quand la mesure est allumée, le jeu demande aussi à <b>Firebase Remote Config</b>, au plus toutes les 12 heures, ses réglages de publicité, comme le nombre de parties avant la première. Cette demande envoie l'identifiant d'installation, la langue, le pays, le fuseau horaire et les versions du jeu et du système. Les réglages reçus restent sur l'appareil.</p>
+		<p>Là où le formulaire de consentement s'affiche (voir plus bas), la mesure ne s'allume qu'avec votre accord. Ailleurs, elle est allumée dès le premier lancement. Partout, le réglage <b>« Usage stats »</b>, dans la carte de pause et de réglages, l'éteint aussitôt. Google décrit ce que collecte Google Analytics sur <a href="https://support.google.com/analytics/answer/11582702">cette page</a>, et son traitement dans sa <a href="https://policies.google.com/privacy">politique de confidentialité</a>.</p>
+	</div>
+
+	<div class="card">
 		<h2>Votre consentement, et comment changer d'avis</h2>
 		<p>Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un <b>formulaire de consentement</b> (Google User Messaging Platform) s'affiche au premier lancement, avant toute publicité. <b>Refuser ne change rien au jeu</b> : les mêmes publicités et la même balle offerte restent proposées, en version non personnalisée.</p>
+		<p>Sur Android, ce formulaire décide aussi de la <b>mesure d'audience</b> : sans votre accord, elle reste éteinte et le jeu n'envoie aucune statistique. Si vous retirez un accord déjà donné, Firebase envoie de lui-même une dernière fois votre nouveau choix. Cet envoi porte l'identifiant d'installation, l'appareil (modèle, système, langue, fuseau horaire), la version du jeu et l'achat éventuel de « Remove ads », sans aucun événement de partie. Ensuite, plus rien ne part.</p>
 		<p>Tant que la loi de votre territoire l'exige, le lien <b>« Privacy choices »</b>, en bas de la carte de pause et de réglages, rouvre ce formulaire à tout moment.</p>
 		<p>Sur iOS, la demande d'autorisation de suivi (App Tracking Transparency) n'est présentée que si elle est nécessaire ; sans autorisation, les annonces ne sont pas personnalisées.</p>
 	</div>
@@ -280,16 +290,15 @@
 		<h2>Ce qui n'existe pas dans Starflip</h2>
 		<ul class="status">
 			<li><span class="tag">Absent</span> Compte Starflip ou mot de passe à créer</li>
-			<li><span class="tag">Absent</span> SDK d'analytique ou de mesure d'audience</li>
 			<li><span class="tag">Absent</span> Abonnement, monnaie virtuelle ou achat de hasard</li>
-			<li><span class="tag">Absent</span> Partage de données avec un autre tiers qu'AdMob, Google Play, Google Play Games et Unity IAP</li>
+			<li><span class="tag">Absent</span> Partage de données avec un autre tiers qu'AdMob, Google Analytics for Firebase, Google Play, Google Play Games et Unity IAP</li>
 			<li><span class="tag">Absent</span> Accès aux contacts, photos, micro, caméra, position</li>
 		</ul>
 	</div>
 
 	<div class="card">
 		<h2>Modifications de cette politique</h2>
-		<p>Cette page change chaque fois que le traitement de données de Starflip change vraiment. La date « en vigueur » en haut de page indique toujours la version courante. Version 2 (2026-12-03) : le classement Google Play Games, sur Android. Version 1 (2026-12-02) : première version, avec Google AdMob, l'achat « Remove ads » et Unity IAP.</p>
+		<p>Cette page change chaque fois que le traitement de données de Starflip change vraiment. La date « en vigueur » en haut de page indique toujours la version courante. Version 3 (2026-12-04) : la mesure d'audience par Google Analytics for Firebase, et les réglages de publicité de Firebase Remote Config, sur Android. Version 2 (2026-12-03) : le classement Google Play Games, sur Android. Version 1 (2026-12-02) : première version, avec Google AdMob, l'achat « Remove ads » et Unity IAP.</p>
 	</div>
 
 	<header id="en" style="margin-top: 44px;">
@@ -302,26 +311,26 @@
 		<span>App <b>Starflip</b></span>
 		<span>Package <b>com.ppeb.starflip</b></span>
 		<span>Publisher <b>PPEB</b></span>
-		<span>Effective <b>2026-12-03</b> (version 2)</span>
+		<span>Effective <b>2026-12-04</b> (version 3)</span>
 		<span>Contact <b><a href="mailto:ppeb.dev@gmail.com">ppeb.dev@gmail.com</a></b></span>
 	</div>
 
 	<div class="card headline">
 		<div class="dot">&#10022;</div>
-		<p><b>Your game stays on your phone.</b> Only your score leaves it, on Android, if you are signed in to Google Play Games. Starflip creates no account for you and has no analytics tool. Four services process data off your device: Google AdMob for the ads, Google Play for the optional purchase that removes them, Unity IAP, the library that connects the game to Google Play, and Google Play Games for the leaderboard.</p>
+		<p><b>Your game stays on your phone.</b> On Android, two things leave it: your score, if you are signed in to Google Play Games, and gameplay statistics without your name, as long as audience measurement is on (in Europe, only if you agreed to it). Starflip creates no account for you. Five services process data off your device: Google AdMob for the ads, Google Play for the optional purchase that removes them, Unity IAP, the library that connects the game to Google Play, Google Play Games for the leaderboard, and Google Analytics for Firebase for audience measurement.</p>
 	</div>
 
 	<div class="card">
 		<h2>What the game keeps on your device</h2>
-		<p><b>Your profile</b>, in the app's private storage: best scores, charted plates, achievements, the number of games, launches and flipper strokes (they set the tips and the help of your first games). None of it leaves the device, except your scores when you are signed in to Google Play Games (see below).</p>
-		<p><b>Your settings</b>: volumes, shake, flashes, view, vibration.</p>
+		<p><b>Your profile</b>, in the app's private storage: best scores, charted plates, achievements, the number of games, launches and flipper strokes (they set the tips and the help of your first games). None of it leaves the device, except your scores when you are signed in to Google Play Games, and your number of games in the gameplay statistics (see below).</p>
+		<p><b>Your settings</b>: volumes, shake, flashes, view, vibration, usage stats.</p>
 		<p><b>A copy of your "Remove ads" purchase</b>, so you can play ad-free offline. Google Play remains the reference: the game checks it again at every launch.</p>
 		<p><b>Your answer to the consent form</b>, kept on the device by Google's SDK.</p>
 	</div>
 
 	<div class="card">
 		<h2>The ads, and what the ad network collects</h2>
-		<p>Starflip shows <b>a full-screen ad between two games</b>, never during a game, never before your fourth game, and no more than one every three and a half minutes of play. At the end of a game, you can also choose to watch <b>a video to play one more ball</b>. These ads are served by <b>Google AdMob</b> (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).</p>
+		<p>Starflip shows <b>a full-screen ad between two games</b>, never during a game. Today the first one comes after three finished games, and two of them are at least three and a half minutes of play apart. These settings may change without an update of the game, never below two games and two minutes. At the end of a game, you can also choose to watch <b>a video to play one more ball</b>. These ads are served by <b>Google AdMob</b> (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).</p>
 		<p>To serve them, the AdMob SDK may process: your device's <b>advertising identifier</b> (Android: Google advertising ID; iOS: IDFA, only if you allow it), your <b>IP address</b> and the coarse location derived from it, <b>device information</b> (model, OS, language, app version), and your <b>interactions with the ads</b> (impression, click, video completed).</p>
 		<p><b>Purposes</b>: serving ads, frequency capping, measuring impressions and rewards, fraud prevention. With your consent (see below) ads may be personalized; without it they are contextual.</p>
 		<p>Google describes its processing in its <a href="https://policies.google.com/privacy">privacy policy</a> and on <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
@@ -341,8 +350,18 @@
 	</div>
 
 	<div class="card">
+		<h2>Audience measurement: Google Analytics for Firebase, on Android</h2>
+		<p>To learn where new players stop and to tune the ads, Starflip counts how it is played, with <b>Google Analytics for Firebase</b> (Google LLC). The game sends the start and the end of each game, with its length, how it ended and your number of games. It adds the balls lost, the plates charted, the extra ball (offered, tapped, earned), the ads between games (started, closed), the "Remove ads" offer (seen, tapped, bought), and whether you removed the ads or play a test version. It sends neither your name, nor your Play Games profile, nor your score.</p>
+		<p>Firebase adds on its own a <b>randomly drawn installation identifier</b>, your sessions and your first launch, your in-app purchases (product, price), the game's version, the device model, its OS and language, and a coarse location derived from your IP address. It does not collect your device's advertising identifier.</p>
+		<p>Google deletes the detail of these statistics after 14 months; its reports keep only totals. Our Google Analytics account shares this data with Google only for technical support. It is linked to our AdMob account, which reads it for its reports.</p>
+		<p>When measurement is on, the game also asks <b>Firebase Remote Config</b>, at most every 12 hours, for its ad settings, such as the number of games before the first ad. That request sends the installation identifier, the language, the country, the time zone and the versions of the game and the OS. The settings received stay on the device.</p>
+		<p>Where the consent form appears (see below), measurement only turns on with your agreement. Elsewhere, it is on from the first launch. Everywhere, the <b>"Usage stats"</b> setting, on the pause and settings card, turns it off at once. Google describes what Google Analytics collects on <a href="https://support.google.com/analytics/answer/11582702">this page</a>, and its processing in its <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
+	</div>
+
+	<div class="card">
 		<h2>Your consent, and how to change your mind</h2>
 		<p>In the European Economic Area, the United Kingdom and Switzerland, a <b>consent form</b> (Google User Messaging Platform) is shown at first launch, before any ad. <b>Declining changes nothing in the game</b>: the same ads and the same extra ball are offered, non-personalized.</p>
+		<p>On Android, this form also decides <b>audience measurement</b>: without your agreement, it stays off and the game sends no statistics. If you withdraw an agreement you already gave, Firebase sends your new choice one last time, on its own. That message carries the installation identifier, the device (model, OS, language, time zone), the game's version and whether you bought "Remove ads", with no game events. After that, nothing more is sent.</p>
 		<p>As long as the law of your territory requires it, the <b>"Privacy choices"</b> link, at the bottom of the pause and settings card, reopens that form at any time.</p>
 		<p>On iOS, the App Tracking Transparency prompt is only presented when required; without permission, ads are not personalized.</p>
 	</div>
@@ -362,16 +381,15 @@
 		<h2>What does not exist in Starflip</h2>
 		<ul class="status">
 			<li><span class="tag">None</span> Starflip account or password to create</li>
-			<li><span class="tag">None</span> Analytics or audience measurement SDK</li>
 			<li><span class="tag">None</span> Subscription, virtual currency or paid random items</li>
-			<li><span class="tag">None</span> Data sharing with any third party other than AdMob, Google Play, Google Play Games and Unity IAP</li>
+			<li><span class="tag">None</span> Data sharing with any third party other than AdMob, Google Analytics for Firebase, Google Play, Google Play Games and Unity IAP</li>
 			<li><span class="tag">None</span> Access to contacts, photos, microphone, camera, location</li>
 		</ul>
 	</div>
 
 	<div class="card">
 		<h2>Changes to this policy</h2>
-		<p>This page changes whenever Starflip's data processing really changes. The "effective" date at the top always shows the current version. Version 2 (2026-12-03): the Google Play Games leaderboard, on Android. Version 1 (2026-12-02): first version, with Google AdMob, the "Remove ads" purchase and Unity IAP.</p>
+		<p>This page changes whenever Starflip's data processing really changes. The "effective" date at the top always shows the current version. Version 3 (2026-12-04): audience measurement with Google Analytics for Firebase, and the ad settings of Firebase Remote Config, on Android. Version 2 (2026-12-03): the Google Play Games leaderboard, on Android. Version 1 (2026-12-02): first version, with Google AdMob, the "Remove ads" purchase and Unity IAP.</p>
 	</div>
 
 	<footer>
